@@ -71,12 +71,13 @@
 .ai-marquee{margin:0 0 clamp(60px,8vw,120px);padding:20px 0;border-top:1px solid rgba(255,255,255,.22);border-bottom:1px solid rgba(255,255,255,.22)}
 .ai-marquee-mask{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
 .ai-made{margin:0 0 clamp(70px,8vw,130px)}
-.ai-made-list{list-style:none;margin:0;padding:0;border-top:1px solid rgba(255,255,255,.22)}
-.ai-made-list li{display:grid;grid-template-columns:minmax(180px,34%) 1fr;gap:24px;align-items:baseline;padding:26px 0;border-bottom:1px solid rgba(255,255,255,.22)}
+.ai-made-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);column-gap:clamp(24px,3vw,56px);row-gap:clamp(36px,4vw,64px)}
+.ai-made-list li{display:flex;flex-direction:column;gap:14px;padding-top:22px;border-top:1px solid rgba(255,255,255,.22)}
 .ai-made-cmd{font-family:'basis_grotesque_promedium',sans-serif;font-weight:400;font-size:clamp(22px,2.4vw,38px);line-height:1.1;color:#fff}
 .ai-made-cmd em{font-style:normal;color:#a8a8a8}
-.ai-made-desc{margin:0;max-width:640px;font-family:'basis_grotesque_proregular',sans-serif;font-size:clamp(15px,1.35vw,20px);line-height:1.5;color:#a8a8a8}
-@media (max-width:700px){.ai-made-list li{grid-template-columns:1fr;gap:8px;padding:20px 0}}
+.ai-made-desc{margin:0;font-family:'basis_grotesque_proregular',sans-serif;font-size:clamp(14px,1.2vw,18px);line-height:1.5;color:#a8a8a8}
+@media (max-width:1000px){.ai-made-list{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.ai-made-list{grid-template-columns:1fr}}
 .proj-row.row_padding_top{padding-top:2vw!important}
 .proj-section-title{margin:0 0 56px;font-family:'basis_grotesque_promedium',sans-serif;font-weight:400;font-size:clamp(26px,3vw,44px);line-height:1.12;text-transform:uppercase;text-wrap:balance;color:#fff}
 .ai-marquee-track{display:flex;width:max-content;animation:ai-marquee 60s linear infinite;will-change:transform}
