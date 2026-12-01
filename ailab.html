@@ -70,6 +70,13 @@
 .sub-h4{margin:0 0 72px;max-width:760px;font-family:'basis_grotesque_proregular',sans-serif;font-weight:400;font-size:clamp(15px,1.35vw,20px);line-height:1.5;color:#a8a8a8}
 .ai-marquee{margin:0 0 clamp(60px,8vw,120px);padding:20px 0;border-top:1px solid rgba(255,255,255,.22);border-bottom:1px solid rgba(255,255,255,.22)}
 .ai-marquee-mask{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.ai-made{margin:0 0 clamp(70px,8vw,130px)}
+.ai-made-list{list-style:none;margin:0;padding:0;border-top:1px solid rgba(255,255,255,.22)}
+.ai-made-list li{display:grid;grid-template-columns:minmax(180px,34%) 1fr;gap:24px;align-items:baseline;padding:26px 0;border-bottom:1px solid rgba(255,255,255,.22)}
+.ai-made-cmd{font-family:'basis_grotesque_promedium',sans-serif;font-weight:400;font-size:clamp(22px,2.4vw,38px);line-height:1.1;color:#fff}
+.ai-made-cmd em{font-style:normal;color:#a8a8a8}
+.ai-made-desc{margin:0;max-width:640px;font-family:'basis_grotesque_proregular',sans-serif;font-size:clamp(15px,1.35vw,20px);line-height:1.5;color:#a8a8a8}
+@media (max-width:700px){.ai-made-list li{grid-template-columns:1fr;gap:8px;padding:20px 0}}
 .proj-row.row_padding_top{padding-top:2vw!important}
 .proj-section-title{margin:0 0 56px;font-family:'basis_grotesque_promedium',sans-serif;font-weight:400;font-size:clamp(26px,3vw,44px);line-height:1.12;text-transform:uppercase;text-wrap:balance;color:#fff}
 .ai-marquee-track{display:flex;width:max-content;animation:ai-marquee 60s linear infinite;will-change:transform}
@@ -440,6 +447,20 @@ a.proj-arrow{text-decoration:none;cursor:pointer}
 </div>
 
 <div class="content-row tools-row row_padding_top row_padding_left row_padding_right row_padding_bottom full dark-section" data-bgcolor="#171717">
+<div class="ai-made">
+<h4 class="page-block-title has-mask">Things I do with AI:</h4>
+<ul class="ai-made-list">
+<li class="has-animation" data-delay="0"><div class="ai-made-cmd"><em>/</em>research</div><p class="ai-made-desc">Deep dives into a market, a competitor or a topic, summarised into what actually matters.</p></li>
+<li class="has-animation" data-delay="100"><div class="ai-made-cmd"><em>/</em>discovery</div><p class="ai-made-desc">Turning interviews, notes and raw data into insights and opportunity areas.</p></li>
+<li class="has-animation" data-delay="200"><div class="ai-made-cmd"><em>/</em>team-training</div><p class="ai-made-desc">Presentations and workshops that keep the team up to date on the sector and our craft.</p></li>
+<li class="has-animation" data-delay="300"><div class="ai-made-cmd"><em>/</em>handoff</div><p class="ai-made-desc">Clean specs and documentation so design and development pick up exactly where I left off.</p></li>
+<li class="has-animation" data-delay="0"><div class="ai-made-cmd"><em>/</em>design-system</div><p class="ai-made-desc">Building and documenting components, tokens and rules so every product looks and feels consistent.</p></li>
+<li class="has-animation" data-delay="100"><div class="ai-made-cmd"><em>/</em>code</div><p class="ai-made-desc">Writing, reviewing and fixing code to bring interfaces to life, from small snippets to full pages.</p></li>
+<li class="has-animation" data-delay="200"><div class="ai-made-cmd"><em>/</em>mvp</div><p class="ai-made-desc">Taking an idea to a working first version fast, to test it with real people.</p></li>
+<li class="has-animation" data-delay="300"><div class="ai-made-cmd"><em>/</em>automation</div><p class="ai-made-desc">Automating repetitive tasks and workflows so more time goes to the work that matters.</p></li>
+<li class="has-animation" data-delay="0"><div class="ai-made-cmd"><em>/</em>new-ideas</div><p class="ai-made-desc">Brainstorming and exploring new concepts, products and directions before committing to one.</p></li>
+</ul>
+</div>
 <h4 class="page-block-title has-mask">Built with:</h4>
 <div class="tools-groups">
 <div class="tool-group has-animation" data-delay="0"><div class="tool-group-label">Code, apps and images</div><div class="tool-group-cards" data-n="3">
