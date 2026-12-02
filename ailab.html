@@ -74,6 +74,17 @@
 .ai-made-list{display:grid;align-items:start;gap:14px;grid-template-columns:repeat(3,1fr)}
 @media (max-width:1000px){.ai-made-list{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:600px){.ai-made-list{grid-template-columns:1fr}}
+.ai-personal{margin-top:clamp(80px,9vw,140px)}
+.personal-grid{display:grid;align-items:start;gap:14px;grid-template-columns:repeat(4,1fr)}
+.personal{display:flex;flex-direction:column;gap:0;padding:14px 14px 22px}
+.personal .proj-img{margin-bottom:22px;border-radius:12px}
+.personal-title{margin:0 0 10px;font-family:'basis_grotesque_promedium',sans-serif;font-weight:400;font-size:22px;line-height:1.1;color:#fff;text-transform:none}
+.personal-text{margin:0;padding:0 6px;font-size:13px;line-height:1.6;color:#a8a8a8;text-transform:none}
+.personal-title,.personal .proj-tools-label,.personal .proj-tools{padding:0 6px}
+.personal .proj-tools-label{margin:22px 0 8px;font-family:'basis_grotesque_promedium',sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#8a8a8a}
+.personal .proj-tools{margin:0;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:#c9b8ff}
+@media (max-width:1100px){.personal-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.personal-grid{grid-template-columns:1fr}}
 .proj-row.row_padding_top{padding-top:2vw!important}
 .proj-section-title{margin:0 0 56px;font-family:'basis_grotesque_promedium',sans-serif;font-weight:400;font-size:clamp(26px,3vw,44px);line-height:1.12;text-transform:uppercase;text-wrap:balance;color:#fff}
 .ai-marquee-track{display:flex;width:max-content;animation:ai-marquee 60s linear infinite;will-change:transform}
@@ -511,6 +522,15 @@ a.proj-arrow{text-decoration:none;cursor:pointer}
 <div class="proj-media"><div class="proj-img">Image or video</div></div>
 <span class="proj-arrow" aria-hidden="true"><span class="arr arr-1"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4.5 16.5 10 11 15.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="arr arr-2"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4.5 16.5 10 11 15.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
 </article>
+</div>
+<div class="ai-personal">
+<h4 class="page-block-title has-mask">Personal tools:</h4>
+<div class="personal-grid">
+<article class="card personal has-animation" data-delay="0"><div class="proj-img">Image</div><h3 class="personal-title">Vaultly</h3><p class="personal-text">A repository for all my passwords, kept in one safe place.</p><p class="proj-tools-label">Tools</p><p class="proj-tools"><span>[Tool 1]</span><span>[Tool 2]</span></p></article>
+<article class="card personal has-animation" data-delay="100"><div class="proj-img">Image</div><h3 class="personal-title">My Portfolio</h3><p class="personal-text">An investment portfolio tracker that brings my whole investment portfolio together in one view.</p><p class="proj-tools-label">Tools</p><p class="proj-tools"><span>[Tool 1]</span><span>[Tool 2]</span></p></article>
+<article class="card personal has-animation" data-delay="200"><div class="proj-img">Image</div><h3 class="personal-title">My Expenses</h3><p class="personal-text">A tool to record my expenses, build budgets and make decisions about my spending and future projects.</p><p class="proj-tools-label">Tools</p><p class="proj-tools"><span>[Tool 1]</span><span>[Tool 2]</span></p></article>
+<article class="card personal has-animation" data-delay="300"><div class="proj-img">Image</div><h3 class="personal-title">English for Interviews</h3><p class="personal-text">A tool that helps me prepare and improve my English level for job interviews.</p><p class="proj-tools-label">Tools</p><p class="proj-tools"><span>[Tool 1]</span><span>[Tool 2]</span></p></article>
+</div>
 </div>
 </div>
 
