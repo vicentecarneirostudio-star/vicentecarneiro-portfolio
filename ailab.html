@@ -93,6 +93,12 @@ main,#main-page-content{overflow:clip!important}
 .proj-label{margin:0 0 12px;font-family:'basis_grotesque_promedium',sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#8a8a8a}
 .proj-title{margin:0;font-family:'basis_grotesque_promedium',sans-serif;font-weight:400;font-size:clamp(24px,2.3vw,36px);line-height:1.15;color:#fff;text-transform:none}
 .proj-text p{margin:0 0 14px}.proj-text p:last-child{margin:0}
+.proj-text .proj-tools-label{margin:26px 0 8px;font-family:'basis_grotesque_promedium',sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#8a8a8a}
+.proj-text .proj-tools{display:flex;flex-wrap:wrap;gap:6px 18px}
+.proj-tools a{display:inline-flex;align-items:center;gap:6px;color:#c9b8ff;text-decoration:none;transition:color .25s ease}
+.proj-tools-arr{flex:none;transition:transform .3s ease}
+.proj-tools a:hover .proj-tools-arr{transform:translate(2px,-2px)}
+.proj-tools a:hover{color:#e4dbff;text-decoration:underline;text-underline-offset:3px}
 .proj-text{grid-column:2;grid-row:1;margin:4px 0 0;font-size:15px;line-height:1.6;color:#a8a8a8;text-transform:none}
 .proj-media{grid-column:3;grid-row:1 / span 2}
 .proj-img img{display:block;width:100%;height:100%;object-fit:cover}
@@ -483,7 +489,7 @@ a.proj-arrow{text-decoration:none;cursor:pointer}
 <div class="proj-list">
 <article class="proj has-animation" data-delay="0">
 <div class="proj-head"><div class="proj-label">Project</div><h3 class="proj-title">Tracea</h3></div>
-<div class="proj-text"><p>A web app to document and share the stocks, ETFs and crypto you own. Before every purchase you write down your thesis: what you see, what you expect and what would make you change your mind, so you decide with a plan instead of on impulse.</p><p>I use: Claude, Vercel, GitHub</p></div>
+<div class="proj-text"><p>A web app to document and share the stocks, ETFs and crypto you own. Before every purchase you write down your thesis: what you see, what you expect and what would make you change your mind, so you decide with a plan instead of on impulse.</p><p class="proj-tools-label">Tools</p><p class="proj-tools"><a href="https://claude.ai" target="_blank" rel="noopener">Claude<svg class="proj-tools-arr" width="9" height="9" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8 8 2M3.5 2H8v4.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="https://vercel.com" target="_blank" rel="noopener">Vercel<svg class="proj-tools-arr" width="9" height="9" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8 8 2M3.5 2H8v4.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="https://github.com" target="_blank" rel="noopener">GitHub<svg class="proj-tools-arr" width="9" height="9" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8 8 2M3.5 2H8v4.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p></div>
 <div class="proj-media"><div class="proj-img"><img src="images/ailab/tracea.webp" alt="Tracea: a woman in blue walking with a phone, with the headline Comienza a documentar tus inversiones" loading="lazy"></div></div>
 <a class="proj-arrow" href="https://tracea-flax.vercel.app/#/" target="_blank" rel="noopener" aria-label="Open Tracea"><span class="arr arr-1"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4.5 16.5 10 11 15.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="arr arr-2"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4.5 16.5 10 11 15.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
 </article>
