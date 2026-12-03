@@ -118,8 +118,9 @@
 .personal-media .pc,.personal-media .proj-img{width:100%;border-radius:18px 18px 0 0!important}
 .personal .proj-tools-inline{margin-top:22px;align-items:center;gap:6px 14px}
 .personal .proj-tools-inline .proj-tools-label{margin:0}
-.page-nav-home{color:#c9b8ff;text-decoration:underline;text-underline-offset:4px;transition:color .25s ease}
-.page-nav-home:hover{color:#e4dbff}
+.ai-closing{text-align:left}
+.ai-closing h3{margin:0 0 16px}
+.ai-closing p{margin:0 0 44px;color:#a8a8a8}
 #pc-lightbox{position:fixed;inset:0;z-index:100000;background:rgba(10,10,10,.94);display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:opacity .3s ease,visibility .3s}
 #pc-lightbox.open{opacity:1;visibility:visible}
 #pc-lightbox img{max-width:88vw;max-height:84vh;border-radius:12px;object-fit:contain;user-select:none}
@@ -588,10 +589,19 @@ a.proj-arrow{text-decoration:none;cursor:pointer}
                             <div class="page-nav-wrap">
                                 <div class="page-nav-caption content-full-width block-title marquee-title">
                                     <div class="inner">
-                                        <div class="next-hero-subtitle-wrapper"><div class="next-hero-subtitle">
-                                        	<span>We keep creating with the help of AI, more news very soon.</span>
-                                            <span>Go back to the <a class="ajax-link page-nav-home" data-type="page-transition" href="index.html">home and see my portfolio</a></span>
-                                        </div></div>
+                                        <div class="ai-closing">
+                                            <h3 class="has-mask">We keep creating with the help of AI.</h3>
+                                            <p>More news very soon. In the meantime, take a look at the rest of my portfolio.</p>
+                                            <div class="button-box has-animation" data-delay="100">
+                                                <div class="clapat-button-wrap parallax-wrap hide-ball">
+                                                    <div class="clapat-button parallax-element">
+                                                        <div class="button-border rounded parallax-element-second">
+                                                            <a class="ajax-link" data-type="page-transition" href="index.html"><span data-hover="BACK TO HOME">BACK TO HOME</span></a>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
