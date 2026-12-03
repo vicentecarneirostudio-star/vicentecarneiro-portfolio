@@ -85,6 +85,31 @@
 .personal .proj-tools{margin:0;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:#c9b8ff}
 @media (max-width:1100px){.personal-grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:600px){.personal-grid{grid-template-columns:1fr}}
+.personal-title{display:flex;align-items:center;gap:10px}
+.personal-logo{width:28px;height:28px;border-radius:7px;flex:none}
+.personal-sub{margin:-4px 0 10px;padding:0 6px;font-size:13px;color:#8a8a8a;text-transform:none}
+.pc{position:relative;margin-bottom:22px;border-radius:12px;overflow:hidden;background:#262626;aspect-ratio:16/10}
+.pc-view{width:100%;height:100%;overflow:hidden;cursor:zoom-in}
+.pc-track{display:flex;height:100%;transition:transform .5s cubic-bezier(.22,1,.36,1)}
+.pc-track img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;object-position:top center;display:block;user-select:none;-webkit-user-drag:none}
+.pc-btn{position:absolute;top:50%;width:34px;height:34px;margin-top:-17px;border:0;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:0;transition:opacity .25s ease,background .25s ease;padding:0}
+.pc-prev{left:10px}.pc-next{right:10px}
+.pc:hover .pc-btn,.pc-btn:focus-visible{opacity:1}
+.pc-btn:hover{background:rgba(0,0,0,.8)}
+@media (hover:none){.pc-btn{opacity:1}}
+.pc-dots{position:absolute;left:0;right:0;bottom:10px;display:flex;justify-content:center;gap:6px;pointer-events:none}
+.pc-dots span{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.4);transition:background .25s ease}
+.pc-dots span.on{background:#fff}
+#pc-lightbox{position:fixed;inset:0;z-index:100000;background:rgba(10,10,10,.94);display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:opacity .3s ease,visibility .3s}
+#pc-lightbox.open{opacity:1;visibility:visible}
+#pc-lightbox img{max-width:88vw;max-height:84vh;border-radius:12px;object-fit:contain;user-select:none}
+#pc-lightbox button{position:absolute;border:0;background:rgba(255,255,255,.08);color:#fff;width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0;transition:background .25s ease}
+#pc-lightbox button:hover{background:rgba(255,255,255,.18)}
+#pc-lightbox .lb-prev{left:24px;top:50%;margin-top:-24px}
+#pc-lightbox .lb-next{right:24px;top:50%;margin-top:-24px}
+#pc-lightbox .lb-close{top:24px;right:24px}
+#pc-lightbox .lb-count{position:absolute;bottom:24px;left:0;right:0;text-align:center;font-size:13px;color:#a8a8a8}
+@media (max-width:600px){#pc-lightbox .lb-prev{left:10px}#pc-lightbox .lb-next{right:10px}#pc-lightbox img{max-width:94vw}}
 .proj-row.row_padding_top{padding-top:2vw!important}
 .proj-section-title{margin:0 0 56px;font-family:'basis_grotesque_promedium',sans-serif;font-weight:400;font-size:clamp(26px,3vw,44px);line-height:1.12;text-transform:uppercase;text-wrap:balance;color:#fff}
 .ai-marquee-track{display:flex;width:max-content;animation:ai-marquee 60s linear infinite;will-change:transform}
@@ -526,7 +551,7 @@ a.proj-arrow{text-decoration:none;cursor:pointer}
 <div class="ai-personal">
 <h4 class="page-block-title has-mask">Personal tools:</h4>
 <div class="personal-grid">
-<article class="card personal has-animation" data-delay="0"><div class="proj-img">Image</div><h3 class="personal-title">Vaultly</h3><p class="personal-text">A repository for all my passwords, kept in one safe place.</p><p class="proj-tools-label">Tools</p><p class="proj-tools"><span>[Tool 1]</span><span>[Tool 2]</span></p></article>
+<article class="card personal has-animation" data-delay="0"><div class="pc" data-carousel><div class="pc-view"><div class="pc-track"><img src="images/ailab/vaultly/vaultly_1.jpg" alt="Vaultly dark mode: vault overview with search, new password button and category filters" loading="lazy"><img src="images/ailab/vaultly/vaultly_2.jpg" alt="Vaultly dark mode: Entertainment credentials with hidden email and password fields" loading="lazy"><img src="images/ailab/vaultly/vaultly_3.jpg" alt="Vaultly light mode: Social media category selected" loading="lazy"><img src="images/ailab/vaultly/vaultly_4.jpg" alt="Vaultly light mode: searching for a platform" loading="lazy"><img src="images/ailab/vaultly/vaultly_5.jpg" alt="Vaultly: form to add a new credential" loading="lazy"></div></div><button class="pc-btn pc-prev" type="button" aria-label="Previous image"><svg width="14" height="14" viewBox="0 0 10 10" aria-hidden="true"><path d="M6.5 1.5 3 5l3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="pc-btn pc-next" type="button" aria-label="Next image"><svg width="14" height="14" viewBox="0 0 10 10" aria-hidden="true"><path d="M3.5 1.5 7 5 3.5 8.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="pc-dots" aria-hidden="true"></div></div><h3 class="personal-title"><img class="personal-logo" src="images/ailab/vaultly/vaultly_logo.png" alt="" width="28" height="28">Vaultly</h3><p class="personal-sub">My passwords</p><p class="personal-text">A repository for all my passwords, kept in one safe place.</p><p class="proj-tools-label">Tools</p><p class="proj-tools"><span>[Tool 1]</span><span>[Tool 2]</span></p></article>
 <article class="card personal has-animation" data-delay="100"><div class="proj-img">Image</div><h3 class="personal-title">My Portfolio</h3><p class="personal-text">An investment portfolio tracker that brings my whole investment portfolio together in one view.</p><p class="proj-tools-label">Tools</p><p class="proj-tools"><span>[Tool 1]</span><span>[Tool 2]</span></p></article>
 <article class="card personal has-animation" data-delay="200"><div class="proj-img">Image</div><h3 class="personal-title">My Expenses</h3><p class="personal-text">A tool to record my expenses, build budgets and make decisions about my spending and future projects.</p><p class="proj-tools-label">Tools</p><p class="proj-tools"><span>[Tool 1]</span><span>[Tool 2]</span></p></article>
 <article class="card personal has-animation" data-delay="300"><div class="proj-img">Image</div><h3 class="personal-title">English for Interviews</h3><p class="personal-text">A tool that helps me prepare and improve my English level for job interviews.</p><p class="proj-tools-label">Tools</p><p class="proj-tools"><span>[Tool 1]</span><span>[Tool 2]</span></p></article>
@@ -721,6 +746,42 @@ a.proj-arrow{text-decoration:none;cursor:pointer}
   }else{visible=true;schedule()}
 })();
 
+</script>
+<script>
+/* Carrusel de imagenes en Personal tools + visor a pantalla completa */
+(function(){
+  var old=document.getElementById('pc-lightbox');if(old)old.parentNode.removeChild(old);
+  var L='<svg width="18" height="18" viewBox="0 0 10 10" aria-hidden="true"><path d="M6.5 1.5 3 5l3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  var R='<svg width="18" height="18" viewBox="0 0 10 10" aria-hidden="true"><path d="M3.5 1.5 7 5 3.5 8.5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  var X='<svg width="16" height="16" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 2l6 6M8 2 2 8" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>';
+  var lb=document.createElement('div');lb.id='pc-lightbox';lb.setAttribute('role','dialog');lb.setAttribute('aria-modal','true');lb.setAttribute('aria-label','Image viewer');
+  lb.innerHTML='<img alt=""><button class="lb-prev" type="button" aria-label="Previous image">'+L+'</button><button class="lb-next" type="button" aria-label="Next image">'+R+'</button><button class="lb-close" type="button" aria-label="Close">'+X+'</button><div class="lb-count"></div>';
+  document.body.appendChild(lb);
+  var lbImg=lb.querySelector('img'),lbCount=lb.querySelector('.lb-count'),cur=null,idx=0;
+  function show(){var im=cur[idx];lbImg.src=im.src;lbImg.alt=im.alt;lbCount.textContent=(idx+1)+' / '+cur.length}
+  function open(list,i){cur=list;idx=i;show();lb.classList.add('open');lb.querySelector('.lb-close').focus()}
+  function close(){lb.classList.remove('open')}
+  function step(d){if(!cur)return;idx=(idx+d+cur.length)%cur.length;show()}
+  lb.querySelector('.lb-prev').addEventListener('click',function(e){e.stopPropagation();step(-1)});
+  lb.querySelector('.lb-next').addEventListener('click',function(e){e.stopPropagation();step(1)});
+  lb.querySelector('.lb-close').addEventListener('click',close);
+  lb.addEventListener('click',function(e){if(e.target===lb)close()});
+  document.addEventListener('keydown',function(e){if(!lb.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+  var tx=0;lb.addEventListener('touchstart',function(e){tx=e.touches[0].clientX},{passive:true});
+  lb.addEventListener('touchend',function(e){var d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>40)step(d<0?1:-1)});
+  [].slice.call(document.querySelectorAll('[data-carousel]')).forEach(function(c){
+    var track=c.querySelector('.pc-track'),imgs=[].slice.call(track.querySelectorAll('img')),dots=c.querySelector('.pc-dots'),i=0;
+    imgs.forEach(function(){dots.appendChild(document.createElement('span'))});
+    function go(n){i=(n+imgs.length)%imgs.length;track.style.transform='translateX('+(-100*i)+'%)';[].forEach.call(dots.children,function(d,k){d.classList.toggle('on',k===i)})}
+    c.querySelector('.pc-prev').addEventListener('click',function(e){e.stopPropagation();go(i-1)});
+    c.querySelector('.pc-next').addEventListener('click',function(e){e.stopPropagation();go(i+1)});
+    var sx=0,moved=false;
+    c.addEventListener('touchstart',function(e){sx=e.touches[0].clientX;moved=false},{passive:true});
+    c.addEventListener('touchend',function(e){var d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>40){moved=true;go(d<0?i+1:i-1)}});
+    c.querySelector('.pc-view').addEventListener('click',function(){if(!moved)open(imgs,i)});
+    go(0);
+  });
+})();
 </script>
 
 
