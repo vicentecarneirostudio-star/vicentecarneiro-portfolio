@@ -798,12 +798,11 @@ a.proj-arrow{text-decoration:none;cursor:pointer}
     c.addEventListener('touchend',function(e){var d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>40){moved=true;go(d<0?i+1:i-1)}});
     c.querySelector('.pc-view').addEventListener('click',function(){if(!moved)open(imgs,i)});
     go(0);
-    /* Pasa solo cada 1.5 s; se para con el raton encima o con el visor abierto */
+    /* Parado; con el raton encima pasa solo cada 2 s */
     if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)){
-      var hover=false;
-      c.addEventListener('mouseenter',function(){hover=true});
-      c.addEventListener('mouseleave',function(){hover=false});
-      setInterval(function(){if(!hover&&!lb.classList.contains('open')&&!document.hidden)go(i+1)},1500);
+      var t=null;
+      c.addEventListener('mouseenter',function(){clearInterval(t);t=setInterval(function(){if(!lb.classList.contains('open'))go(i+1)},2000)});
+      c.addEventListener('mouseleave',function(){clearInterval(t);t=null});
     }
   });
 })();
