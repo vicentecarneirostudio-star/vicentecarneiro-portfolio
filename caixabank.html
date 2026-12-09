@@ -45,6 +45,14 @@
     height: auto;
 }
 .preloader-wrap { display: none !important; }
+/* Cabecera en móvil: la altura de la cabecera se ajusta al vídeo (16:9) en vez de ocupar toda la pantalla,
+   así no salen bandas negras arriba y abajo (mismo ajuste que ALDI Refresh). El título ocupa 3 líneas en móvil,
+   de ahí 41vw para que no pise el logo. Los !important son porque common.js fija alturas en línea. */
+@media (max-width:767px){
+	.hero-below-caption .hero-translate{height:calc(210px + 41vw)!important}
+	.hero-below-caption #hero.has-image{padding-bottom:56.25vw!important}
+	#hero-image-wrapper{height:56.25vw!important}
+}
 </style></head>
 <body class="hidden hidden-ball hero-below-caption smooth-scroll uppercase-text no-open-animation" data-primary-color="#d2b7fc">
 <main>
