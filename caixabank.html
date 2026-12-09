@@ -29,7 +29,8 @@
     position: relative;
     width: 100%;
     margin: 0;
-    background: #000;
+    background: transparent; /* antes #000: si el bloque quedaba más alto que el vídeo se veía una banda negra */
+    height: auto !important;
     overflow: hidden;
 }
 
