@@ -62,6 +62,15 @@
 .preloader-wrap { display: none !important; }
 /* Galería horizontal: separa la primera imagen del borde izquierdo */
 .panels.panels-inset .panels-container .panel:first-child img{margin-left:clamp(40px,4vw,80px)}
+
+/* Cabecera en móvil: la altura de la cabecera se ajusta al vídeo (16:9) en vez de ocupar toda la pantalla,
+   así no salen bandas negras arriba y abajo. scripts.js toma la altura del título de .hero-translate y
+   common.js fija alturas en línea, de ahí los !important. */
+@media (max-width:767px){
+	.hero-below-caption .hero-translate{height:calc(210px + 28vw)!important}
+	.hero-below-caption #hero.has-image{padding-bottom:56.25vw!important}
+	#hero-image-wrapper{height:56.25vw!important}
+}
 </style></head>
 <body class="hidden hidden-ball hero-below-caption smooth-scroll uppercase-text no-open-animation" data-primary-color="#d2b7fc">
 <main>
