@@ -72,6 +72,13 @@
 	.hero-below-caption #hero.has-image{padding-bottom:56.25vw!important}
 	#hero-image-wrapper{height:56.25vw!important}
 }
+
+/* Imágenes a pantalla completa (parallax) en móvil/tablet: la plantilla las muestra enteras sobre fondo negro
+   dentro de un bloque de 100vh. Aquí el bloque toma la proporción de la imagen (16:9) y la imagen lo llena. */
+@media (max-width:1023px){
+	.full figure.has-parallax{height:56.25vw!important}
+	.full figure.has-parallax > img{object-fit:cover!important;background-color:transparent!important}
+}
 </style></head>
 <body class="hidden hidden-ball hero-below-caption smooth-scroll uppercase-text no-open-animation" data-primary-color="#d2b7fc">
 <main>
