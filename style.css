@@ -4317,3 +4317,33 @@ Fondo transparente: toma el color de cada página. Versión para páginas claras
 	.socials-direct .socials { direction: rtl; }
 	.socials-direct .socials li a { direction: ltr; }
 }
+
+/* ---- Pagina Archive. Va aqui (y no en archive.html) porque las transiciones entre paginas no cargan los <style> de la pagina nueva ---- */
+/* Archive: composición escalonada (opción A de Figma). Los % son sobre el ancho del bloque (1328px en el diseño) */
+.arch-row{display:flex;align-items:flex-start;margin:0 0 clamp(64px,9vw,140px)}
+.arch-row:last-child{margin-bottom:0}
+.arch-work{margin:0;flex:none;box-sizing:border-box}
+.arch-work img{display:block;width:100%;height:auto;border-radius:16px}
+.arch-work h5{margin:16px 0 4px;font-family:'basis_grotesque_promedium',sans-serif;font-size:16px;line-height:1.3;color:#222;text-align:left}
+.arch-work p{margin:0;font-size:12px;line-height:1.5;color:#777;text-align:left}
+.arch-work.w1{width:63.25%}
+.arch-work.w2{width:28.31%;margin-left:8.43%;margin-top:16.57%}
+.arch-work.w3{width:34.94%;margin-left:8.43%}
+.arch-work.w4{width:48.19%;margin-left:8.43%;margin-top:19.58%}
+.arch-work.w5{width:100%}
+.arch-work.w6{width:28.31%;margin-top:13.55%}
+.arch-work.w7{width:63.25%;margin-left:8.43%}
+.arch-work.w8{width:48.19%;margin-left:8.43%;margin-top:9.04%}
+.arch-work.w9{width:34.94%;margin-left:8.43%}
+/* Móvil: una columna; las verticales más estrechas y alternando lado para mantener el ritmo */
+@media (max-width:767px){
+.arch-row{flex-direction:column;align-items:stretch;margin-bottom:44px;gap:44px}
+.arch-row > .arch-work{width:100%;margin:0}
+.arch-work.w2,.arch-work.w6,.arch-work.w9{width:78%;align-self:flex-end}
+.arch-work.w3{width:78%;align-self:flex-start}
+}
+
+/* Cabecera en móvil: título justo debajo del menú, sin hueco en blanco arriba */
+@media (max-width:767px){
+body:has(.arch-row).hero-below-caption #hero #hero-caption{height:auto!important;padding-top:110px;padding-bottom:20px}
+}
