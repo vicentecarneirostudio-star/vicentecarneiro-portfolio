@@ -530,6 +530,7 @@ Function Page Load
 				gsap.set('.hero-arrow', {opacity:1, y:-60});
 				gsap.set('.hero-footer-left, .hero-footer-right', {opacity:1, y:0, rotation:0});
 				gsap.set('.error-button', {opacity:1, y:0, rotation:0});
+				gsap.set('#footer-container', {opacity:1}); // sin animacion de entrada tambien hay que mostrar el pie
 				if ($('body').hasClass('hero-below-caption')) {
 					var heroTranslate = $('.hero-translate').height();
 					gsap.set($("#hero-image-wrapper"), {y:heroTranslate});
