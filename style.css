@@ -4300,3 +4300,20 @@ Fondo transparente: toma el color de cada página. Versión para páginas claras
 /* Prueba: sin scroll lateral en la barra del scroll suave */
 .scrollbar-track-x{display:none!important}
 [data-scrollbar] > .scroll-content{overflow-x:clip}
+
+
+/* ---- Pie: enlaces In y CV visibles directamente (sin el texto "I'm here too") ---- */
+.socials-wrap.socials-direct:hover { transform: none; }
+.socials-wrap.socials-direct .socials li,
+.socials-wrap.socials-direct:hover .socials li:nth-child(n) { opacity: 1; transform: translateY(10px); }
+.socials-direct .socials li { vertical-align: top; }
+.socials-direct .socials li a { white-space: nowrap; }
+.socials-direct .cv-arr { display: inline-block; width: 9px; height: 9px; margin-left: 3px; vertical-align: baseline; }
+
+@media only screen and (max-width: 1024px) {
+	.socials-wrap.socials-direct .socials li,
+	.socials-wrap.socials-direct:hover .socials li:nth-child(n) { transform: none; }
+	/* mismo orden que en escritorio: In y luego CV */
+	.socials-direct .socials { direction: rtl; }
+	.socials-direct .socials li a { direction: ltr; }
+}
