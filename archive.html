@@ -14,7 +14,7 @@
 	</script>
 <title>Archive - Vicente Carneiro Portfolio</title>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="Older and smaller projects by Vicente Carneiro." name="description"/>
+<meta content="Brands and projects Vicente Carneiro has designed for over the past 10 years." name="description"/>
 <meta content="Vicente Carneiro" name="author"/>
 <meta content="noindex, nofollow" name="robots"/>
 <meta charset="utf-8">
@@ -45,25 +45,29 @@
 .ver-label{margin:0 0 28px;font-family:'basis_grotesque_promedium',sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#888}
 .ph-img{background:#e0e0e0;display:flex;align-items:center;justify-content:center;color:#999;font-size:13px}
 
-/* VERSIÓN A: cuadrícula de tarjetas */
-.arch-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px 28px}
-.arch-card .ph-img{aspect-ratio:4/3;border-radius:20px;margin:0 0 18px}
-.arch-card h5{margin:0 0 8px;font-family:'basis_grotesque_promedium',sans-serif;font-size:20px;line-height:1.2;color:#222;text-transform:none}
-.arch-meta{display:flex;gap:10px;flex-wrap:wrap;font-size:14px;color:#666;text-transform:none}
-.arch-meta span+span::before{content:"·";margin-right:10px;color:#aaa}
-
-/* VERSIÓN B: línea de tiempo por años */
-.arch-year{display:grid;grid-template-columns:200px minmax(0,1fr);gap:40px;padding:0 0 64px}
-.arch-year:last-child{padding-bottom:0}
-.arch-year-num{font-family:'basis_grotesque_promedium',sans-serif;font-size:clamp(44px,5vw,72px);line-height:1;color:#222}
-.arch-year-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 28px;align-content:start}
-.arch-item{display:flex;align-items:center;gap:18px}
-.arch-item .ph-img{flex:none;width:120px;aspect-ratio:3/2;border-radius:14px}
-.arch-item h5{margin:0 0 6px;font-family:'basis_grotesque_promedium',sans-serif;font-size:18px;line-height:1.2;color:#222;text-transform:none}
-.arch-gap{height:40px}
-@media (max-width:1100px){.arch-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.arch-year{grid-template-columns:150px minmax(0,1fr);gap:28px}.arch-year-list{grid-template-columns:1fr}}
-@media (max-width:767px){.arch-year{grid-template-columns:1fr;gap:18px;padding-bottom:44px}}
-@media (max-width:560px){.arch-grid{grid-template-columns:1fr;gap:36px}.arch-item .ph-img{width:96px}}
+/* Archive: composición escalonada (opción A de Figma). Los % son sobre el ancho del bloque (1328px en el diseño) */
+.arch-row{display:flex;align-items:flex-start;margin:0 0 clamp(64px,9vw,140px)}
+.arch-row:last-child{margin-bottom:0}
+.arch-work{margin:0;flex:none;box-sizing:border-box}
+.arch-work img{display:block;width:100%;height:auto;border-radius:16px}
+.arch-work h5{margin:16px 0 4px;font-family:'basis_grotesque_promedium',sans-serif;font-size:16px;line-height:1.3;color:#222;text-align:left}
+.arch-work p{margin:0;font-size:12px;line-height:1.5;color:#777;text-align:left}
+.w1{width:63.25%}
+.w2{width:28.31%;margin-left:8.43%;margin-top:16.57%}
+.w3{width:34.94%;margin-left:8.43%}
+.w4{width:48.19%;margin-left:8.43%;margin-top:19.58%}
+.w5{width:100%}
+.w6{width:28.31%;margin-top:13.55%}
+.w7{width:63.25%;margin-left:8.43%}
+.w8{width:48.19%;margin-left:8.43%;margin-top:9.04%}
+.w9{width:34.94%;margin-left:8.43%}
+/* Móvil: una columna; las verticales más estrechas y alternando lado para mantener el ritmo */
+@media (max-width:767px){
+.arch-row{flex-direction:column;align-items:stretch;margin-bottom:44px;gap:44px}
+.arch-work{width:100%;margin:0}
+.w2,.w6,.w9{width:78%;align-self:flex-end}
+.w3{width:78%;align-self:flex-start}
+}
 
 /* Cabecera en móvil: título justo debajo del menú, sin hueco en blanco arriba */
 @media (max-width:767px){
@@ -177,7 +181,7 @@
 <div class="content-full-width parallax-scroll-caption" id="hero-caption">
 <div class="inner">
 <div class="hero-title-wrapper"><h1 class="hero-title"><span>Archive</span></h1></div>
-<div class="hero-subtitle-wrapper"><h5 class="hero-subtitle"><span>Older and smaller projects.</span></h5></div>
+<div class="hero-subtitle-wrapper"><h5 class="hero-subtitle"><span>Over the past 10 years I&rsquo;ve designed for all kinds of brands, from websites and apps to campaigns and visual identities. Here are some of those projects.</span></h5></div>
 </div>
 </div>
 <div id="hero-footer">
@@ -199,31 +203,25 @@
 <div id="main-content">
 <div id="main-page-content">
 <div class="content-row row_padding_top row_padding_left row_padding_right row_padding_bottom full light-section" data-bgcolor="#eee">
-<div class="ver-label">Version A · Cards grid</div>
-<div class="arch-grid">
-<div class="arch-card has-animation" data-delay="0"><div class="ph-img">Image</div><h5>Project name 1</h5><div class="arch-meta"><span>20XX</span><span>Client</span><span>Category</span></div></div>
-<div class="arch-card has-animation" data-delay="100"><div class="ph-img">Image</div><h5>Project name 2</h5><div class="arch-meta"><span>20XX</span><span>Client</span><span>Category</span></div></div>
-<div class="arch-card has-animation" data-delay="200"><div class="ph-img">Image</div><h5>Project name 3</h5><div class="arch-meta"><span>20XX</span><span>Client</span><span>Category</span></div></div>
-<div class="arch-card has-animation" data-delay="0"><div class="ph-img">Image</div><h5>Project name 4</h5><div class="arch-meta"><span>20XX</span><span>Client</span><span>Category</span></div></div>
-<div class="arch-card has-animation" data-delay="100"><div class="ph-img">Image</div><h5>Project name 5</h5><div class="arch-meta"><span>20XX</span><span>Client</span><span>Category</span></div></div>
-<div class="arch-card has-animation" data-delay="200"><div class="ph-img">Image</div><h5>Project name 6</h5><div class="arch-meta"><span>20XX</span><span>Client</span><span>Category</span></div></div>
+<div class="arch-row">
+<figure class="arch-work w1 has-animation" data-delay="0"><img src="images/archive/archive_01.jpg" width="1600" height="1066" alt="Extinction Date &ndash; ALDI"/><h5>Extinction Date</h5><p>ALDI &middot; 2024</p></figure>
+<figure class="arch-work w2 has-animation" data-delay="150"><img src="images/archive/archive_02.jpg" width="1200" height="1600" alt="Relec Digital Campaign &ndash; Relec"/><h5>Relec Digital Campaign</h5><p>Relec &middot; 2022</p></figure>
 </div>
+<div class="arch-row">
+<figure class="arch-work w3 has-animation" data-delay="0"><img src="images/archive/archive_03.jpg" width="1199" height="1600" alt="ALDI Onboarding &ndash; ALDI"/><h5>ALDI Onboarding</h5><p>ALDI &middot; 2025</p></figure>
+<figure class="arch-work w4 has-animation" data-delay="150"><img src="images/archive/archive_04.jpg" width="1600" height="1068" alt="Voices of Progress Campaign &ndash; Fundación &ldquo;la Caixa&rdquo;"/><h5>Voices of Progress Campaign</h5><p>Fundación &ldquo;la Caixa&rdquo; &middot; 2025</p></figure>
 </div>
-
-<div class="content-row row_padding_top row_padding_left row_padding_right row_padding_bottom full light-section" data-bgcolor="#eee">
-<div class="ver-label">Version B · Timeline by year</div>
-<div class="arch-year"><div class="arch-year-num">2025</div><div class="arch-year-list">
-<div class="arch-item has-animation" data-delay="0"><div class="ph-img">Image</div><div><h5>Project name 1</h5><div class="arch-meta"><span>Client</span><span>Category</span></div></div></div>
-<div class="arch-item has-animation" data-delay="0"><div class="ph-img">Image</div><div><h5>Project name 2</h5><div class="arch-meta"><span>Client</span><span>Category</span></div></div></div>
-</div></div>
-<div class="arch-year"><div class="arch-year-num">2024</div><div class="arch-year-list">
-<div class="arch-item has-animation" data-delay="0"><div class="ph-img">Image</div><div><h5>Project name 3</h5><div class="arch-meta"><span>Client</span><span>Category</span></div></div></div>
-<div class="arch-item has-animation" data-delay="0"><div class="ph-img">Image</div><div><h5>Project name 4</h5><div class="arch-meta"><span>Client</span><span>Category</span></div></div></div>
-<div class="arch-item has-animation" data-delay="0"><div class="ph-img">Image</div><div><h5>Project name 5</h5><div class="arch-meta"><span>Client</span><span>Category</span></div></div></div>
-</div></div>
-<div class="arch-year"><div class="arch-year-num">2023</div><div class="arch-year-list">
-<div class="arch-item has-animation" data-delay="0"><div class="ph-img">Image</div><div><h5>Project name 6</h5><div class="arch-meta"><span>Client</span><span>Category</span></div></div></div>
-</div></div>
+<div class="arch-row">
+<figure class="arch-work w5 has-animation" data-delay="0"><img src="images/archive/archive_05.jpg" width="2200" height="1239" alt="Music Experience &ndash; CaixaBank"/><h5>Music Experience</h5><p>CaixaBank &middot; 2022</p></figure>
+</div>
+<div class="arch-row">
+<figure class="arch-work w6 has-animation" data-delay="0"><img src="images/archive/archive_06.jpg" width="1200" height="1600" alt="Paranix Digital Campaign &ndash; Paranix"/><h5>Paranix Digital Campaign</h5><p>Paranix &middot; 2020</p></figure>
+<figure class="arch-work w7 has-animation" data-delay="150"><img src="images/archive/archive_07.jpg" width="1600" height="1066" alt="Web Catalog &ndash; Haier"/><h5>Web Catalog</h5><p>Haier &middot; 2021</p></figure>
+</div>
+<div class="arch-row">
+<figure class="arch-work w8 has-animation" data-delay="0"><img src="images/archive/archive_08.jpg" width="1600" height="1068" alt="Fashion E-commerce &ndash; DOMO"/><h5>Fashion E-commerce</h5><p>DOMO &middot; 2017</p></figure>
+<figure class="arch-work w9 has-animation" data-delay="150"><img src="images/archive/archive_09.jpg" width="1199" height="1600" alt="Product Landing Page &ndash; Beko"/><h5>Product Landing Page</h5><p>Beko &middot; 2021</p></figure>
+</div>
 </div>
 </div>
 <!--/Main Page Content -->
