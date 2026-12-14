@@ -3028,6 +3028,10 @@ Function Core
 					
 					newPageHead.innerHTML = newPageRawHead;
 
+					// Estilos propios de cada pagina (<style data-page-style>): quitar los de la anterior y poner los de la nueva
+					head.querySelectorAll('style[data-page-style]').forEach(function(st){ st.remove(); });
+					newPageHead.querySelectorAll('style[data-page-style]').forEach(function(st){ head.appendChild(st); });
+
 					var oldHeadTags = head.querySelectorAll(headTags);
 					var newHeadTags = newPageHead.querySelectorAll(headTags);
 					
