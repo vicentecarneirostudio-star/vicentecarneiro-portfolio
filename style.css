@@ -4032,11 +4032,6 @@ Puntos: visto (oscuro) / actual (píldora con progreso) / pendiente (gris)
 .planner-slider.is-paused .planner-slider-fill,
 .planner-slider.is-away .planner-slider-fill { animation-play-state: paused; }
 
-.planner-slider.is-stopped .planner-slider-dot.is-active .planner-slider-fill {
-    animation: none;
-    width: 100%;
-}
-
 @keyframes planner-fill {
     from { width: 0; }
     to { width: 100%; }
@@ -4099,28 +4094,6 @@ el alto (arriba/abajo) queda fijo y, si la proporción difiere, se recorta por l
 
 /* Botón pausa / play junto a los puntos del slider de ALDI Planner
    Solo el icono (blanco, esquinas redondeadas), sin círculo de fondo. */
-
-.planner-slider-toggle {
-    flex: 0 0 auto;
-    width: 12px;
-    height: 12px;
-    margin-left: 2px;
-    padding: 0;
-    border: 0;
-    background-color: transparent;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Crect x=%224.5%22 y=%223%22 width=%225.5%22 height=%2218%22 rx=%222.2%22 fill=%22%23fff%22/%3E%3Crect x=%2214%22 y=%223%22 width=%225.5%22 height=%2218%22 rx=%222.2%22 fill=%22%23fff%22/%3E%3C/svg%3E");
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: 12px 12px;
-    cursor: pointer;
-    transition: transform .3s ease, opacity .3s ease;
-}
-
-.planner-slider-toggle.is-play {
-    background-image: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath d=%22M7.5 5 L19 12 L7.5 19 Z%22 fill=%22%23fff%22 stroke=%22%23fff%22 stroke-width=%223%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E");
-}
-
-.planner-slider-toggle:hover { transform: scale(1.15); }
 
 /*--------------------------------------------------
 Portada animada de ALDI Planner (home): capa con la secuencia de imágenes.
