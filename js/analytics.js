@@ -32,7 +32,7 @@
 			'#vc-cookies .vc-btns{display:flex;gap:8px;flex-shrink:0}' +
 			'#vc-cookies button{width:40px;height:40px;padding:0;display:flex;align-items:center;justify-content:center;' +
 			'border-radius:50%;border:0;cursor:pointer;background:#c9b0f8;color:#111;' +
-			'transition:background .3s,color .3s}' +
+			'transition:none}' +
 			'#vc-cookies button svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}' +
 			'#vc-cookies button.vc-yes{display:block;width:auto;height:40px;padding:0;border-radius:999px;background:#c9b0f8;color:#111;overflow:hidden;' +
 			"font-family:'basis_grotesque_promedium',Arial,sans-serif;font-size:13px;letter-spacing:.06em;text-transform:uppercase}" +
