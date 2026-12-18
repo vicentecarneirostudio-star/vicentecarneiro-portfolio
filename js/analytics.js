@@ -31,7 +31,7 @@
 			'#vc-cookies p{margin:0;flex:1}' +
 			'#vc-cookies .vc-btns{display:flex;gap:8px;flex-shrink:0}' +
 			'#vc-cookies button{width:40px;height:40px;padding:0;display:flex;align-items:center;justify-content:center;' +
-			'border-radius:50%;border:1px solid #111;cursor:pointer;background:transparent;color:#111;' +
+			'border-radius:50%;border:1px solid #fff;cursor:pointer;background:transparent;color:#fff;' +
 			'transition:background .25s,color .25s,border-color .25s}' +
 			'#vc-cookies button svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}' +
 			'#vc-cookies button:hover{background:#a67ff2;border-color:#a67ff2;color:#fff}' +
@@ -43,7 +43,7 @@
 		box.setAttribute('role', 'dialog');
 		box.setAttribute('aria-label', 'Cookies');
 		box.innerHTML =
-			'<p>This site uses analytics cookies. Do you accept?</p>' +
+			'<p>This site uses analytics cookies. Nothing is shared or used for ads. Do you accept?</p>' +
 			'<div class="vc-btns">' +
 			'<button type="button" class="vc-no" aria-label="Reject cookies"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>' +
 			'<button type="button" class="vc-yes" aria-label="Accept cookies"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button>' +
