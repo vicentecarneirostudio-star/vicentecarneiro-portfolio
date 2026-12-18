@@ -23,17 +23,19 @@
 	function showBanner() {
 		var css = document.createElement('style');
 		css.textContent =
-			'#vc-cookies{position:fixed;left:24px;bottom:24px;z-index:100000;max-width:360px;padding:20px 22px;' +
-			'background:#fff;color:#111;border-radius:14px;box-shadow:0 10px 40px rgba(0,0,0,.18);' +
-			"font-family:'basis_grotesque_proregular',Arial,sans-serif;font-size:14px;line-height:1.45}" +
-			'#vc-cookies p{margin:0 0 14px}' +
-			'#vc-cookies .vc-btns{display:flex;gap:8px}' +
-			'#vc-cookies button{flex:1;padding:10px 14px;border-radius:999px;border:1px solid #111;cursor:pointer;' +
-			"font:inherit;font-family:'basis_grotesque_promedium',Arial,sans-serif;font-size:14px;transition:opacity .2s}" +
-			'#vc-cookies button:hover{opacity:.75}' +
-			'#vc-cookies .vc-yes{background:#111;color:#fff}' +
-			'#vc-cookies .vc-no{background:#fff;color:#111}' +
-			'@media (max-width:600px){#vc-cookies{left:12px;right:12px;bottom:12px;max-width:none}}';
+			'#vc-cookies{position:fixed;left:24px;bottom:24px;z-index:100000;max-width:500px;padding:12px 12px 12px 22px;' +
+			'display:flex;align-items:center;gap:16px;' +
+			'background:rgba(255,255,255,.45);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);' +
+			'border:1px solid rgba(255,255,255,.6);color:#111;border-radius:999px;box-shadow:0 12px 40px rgba(60,30,120,.18);' +
+			"font-family:'basis_grotesque_proregular',Arial,sans-serif;font-size:14px;line-height:1.35}" +
+			'#vc-cookies p{margin:0;flex:1}' +
+			'#vc-cookies .vc-btns{display:flex;gap:8px;flex-shrink:0}' +
+			'#vc-cookies button{width:40px;height:40px;padding:0;display:flex;align-items:center;justify-content:center;' +
+			'border-radius:50%;border:1px solid #111;cursor:pointer;background:transparent;color:#111;' +
+			'transition:background .25s,color .25s,border-color .25s}' +
+			'#vc-cookies button svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}' +
+			'#vc-cookies button:hover{background:#a67ff2;border-color:#a67ff2;color:#fff}' +
+			'@media (max-width:600px){#vc-cookies{left:12px;right:12px;bottom:12px;max-width:none;border-radius:28px}}';
 		document.head.appendChild(css);
 
 		var box = document.createElement('div');
@@ -41,9 +43,11 @@
 		box.setAttribute('role', 'dialog');
 		box.setAttribute('aria-label', 'Cookies');
 		box.innerHTML =
-			'<p>I use cookies to understand how many people visit this site. Nothing is shared or used for ads.</p>' +
-			'<div class="vc-btns"><button type="button" class="vc-no">Reject</button>' +
-			'<button type="button" class="vc-yes">Accept</button></div>';
+			'<p>This site uses analytics cookies. Do you accept?</p>' +
+			'<div class="vc-btns">' +
+			'<button type="button" class="vc-no" aria-label="Reject cookies"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>' +
+			'<button type="button" class="vc-yes" aria-label="Accept cookies"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button>' +
+			'</div>';
 		box.querySelector('.vc-yes').onclick = function () { set('granted'); box.remove(); loadGA(); };
 		box.querySelector('.vc-no').onclick = function () { set('denied'); box.remove(); };
 		document.body.appendChild(box);
