@@ -23,19 +23,19 @@
 	function showBanner() {
 		var css = document.createElement('style');
 		css.textContent =
-			'#vc-cookies{position:fixed;left:24px;bottom:24px;z-index:100000;max-width:500px;padding:12px 12px 12px 22px;' +
+			'#vc-cookies{position:fixed;left:24px;bottom:24px;z-index:100000;max-width:calc(100vw - 48px);padding:12px 12px 12px 22px;' +
 			'display:flex;align-items:center;gap:16px;' +
 			'background:rgba(255,255,255,.45);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);' +
 			'border:1px solid rgba(255,255,255,.6);color:#111;border-radius:999px;box-shadow:0 12px 40px rgba(60,30,120,.18);' +
 			"font-family:'basis_grotesque_proregular',Arial,sans-serif;font-size:14px;line-height:1.35}" +
-			'#vc-cookies p{margin:0;flex:1}' +
+			'#vc-cookies p{margin:0;flex:1;white-space:nowrap}' +
 			'#vc-cookies .vc-btns{display:flex;gap:8px;flex-shrink:0}' +
 			'#vc-cookies button{width:40px;height:40px;padding:0;display:flex;align-items:center;justify-content:center;' +
-			'border-radius:50%;border:1px solid #fff;cursor:pointer;background:transparent;color:#fff;' +
+			'border-radius:50%;border:1px solid #c9b0f8;cursor:pointer;background:transparent;color:#c9b0f8;' +
 			'transition:background .25s,color .25s,border-color .25s}' +
 			'#vc-cookies button svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}' +
 			'#vc-cookies button:hover{background:#a67ff2;border-color:#a67ff2;color:#fff}' +
-			'@media (max-width:600px){#vc-cookies{left:12px;right:12px;bottom:12px;max-width:none;border-radius:28px}}';
+			'@media (max-width:700px){#vc-cookies{left:12px;right:12px;bottom:12px;max-width:none;border-radius:28px}#vc-cookies p{white-space:normal}}';
 		document.head.appendChild(css);
 
 		var box = document.createElement('div');
