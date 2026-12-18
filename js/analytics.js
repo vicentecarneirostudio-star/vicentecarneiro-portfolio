@@ -26,19 +26,19 @@
 			'#vc-cookies{position:fixed;left:24px;bottom:24px;z-index:100000;max-width:calc(100vw - 48px);padding:12px 12px 12px 22px;' +
 			'display:flex;align-items:center;gap:16px;' +
 			'background:rgba(255,255,255,.45);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);' +
-			'color:#111;border-radius:999px;box-shadow:0 12px 40px rgba(60,30,120,.18);' +
+			'border:1px solid rgba(255,255,255,.55);color:#111;border-radius:999px;box-shadow:0 12px 40px rgba(60,30,120,.18);' +
 			"font-family:'basis_grotesque_proregular',Arial,sans-serif;font-size:14px;line-height:1.35}" +
 			'#vc-cookies p{margin:0;flex:1;white-space:nowrap}' +
 			'#vc-cookies .vc-btns{display:flex;gap:8px;flex-shrink:0}' +
 			'#vc-cookies button{width:40px;height:40px;padding:0;display:flex;align-items:center;justify-content:center;' +
-			'border-radius:50%;border:0;cursor:pointer;background:#e7dcfc;color:#111;' +
+			'border-radius:50%;border:0;cursor:pointer;background:#c9b0f8;color:#111;' +
 			'transition:background .25s,color .25s,border-color .25s}' +
 			'#vc-cookies button svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}' +
 			'#vc-cookies button.vc-yes{width:auto;padding:0 22px;border-radius:999px;background:#c9b0f8;color:#111;overflow:hidden;' +
 			"font-family:'basis_grotesque_promedium',Arial,sans-serif;font-size:13px;letter-spacing:.06em;text-transform:uppercase}" +
-			'#vc-cookies .vc-yes span{position:relative;display:block;line-height:40px;transition:transform .25s}' +
+			'#vc-cookies .vc-yes span{position:relative;display:block;line-height:40px;pointer-events:none;will-change:transform;backface-visibility:hidden;transition:transform .4s cubic-bezier(.65,0,.35,1)}' +
 			'#vc-cookies .vc-yes span::before{position:absolute;top:100%;left:0;width:100%;text-align:center;content:attr(data-hover)}' +
-			'#vc-cookies .vc-yes:hover span{transform:translateY(-100%)}' +
+			'#vc-cookies .vc-yes:hover span{transform:translate3d(0,-100%,0)}' +
 			'#vc-cookies button:hover{background:#8d63e8;color:#fff}' +
 			'@media (max-width:700px){#vc-cookies{left:12px;right:12px;bottom:12px;max-width:none;flex-direction:column;align-items:stretch;gap:12px;padding:18px 18px 14px;border-radius:24px}#vc-cookies p{white-space:normal;text-align:left}#vc-cookies .vc-btns{justify-content:flex-start}}';
 		document.head.appendChild(css);
