@@ -35,7 +35,7 @@
 			'transition:background .25s,color .25s,border-color .25s}' +
 			'#vc-cookies button svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}' +
 			'#vc-cookies button:hover{background:#a67ff2;border-color:#a67ff2;color:#fff}' +
-			'@media (max-width:700px){#vc-cookies{left:12px;right:12px;bottom:12px;max-width:none;border-radius:28px}#vc-cookies p{white-space:normal}}';
+			'@media (max-width:700px){#vc-cookies{left:12px;right:12px;bottom:12px;max-width:none;flex-direction:column;align-items:stretch;gap:12px;padding:18px 18px 14px;border-radius:24px}#vc-cookies p{white-space:normal;text-align:center}#vc-cookies .vc-btns{justify-content:center}}';
 		document.head.appendChild(css);
 
 		var box = document.createElement('div');
